@@ -1,0 +1,1 @@
+Version de [[Dimension|dimension]] qui ne possède nul pareille et n'est pas reproduisible car comportant le plus souvent des comportements non-euclidiens ([[Fractale {Dimension}|dimensions fractales]] par exemple)

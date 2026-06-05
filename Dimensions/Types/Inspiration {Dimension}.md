@@ -1,0 +1,5 @@
+> Type : [[Dimension]]
+
+Une **dimension d'Inspiration** est un type de dimension unique, car ce type provient de l'imaginaire collectif. La majorité de ces dimensions proviennent le plus souvent d'éléments de pop-culture tel que des univers de jeu-vidéo ou de films voire encore de bande-dessiné.
+
+Ces dimensions sont dites "**mémétiques**", c'est à dire que leur existence dépends de la pensée collective, certains univers peuvent carrément disparaître si ils sont oubliés par la majorité. Bien heureusement il est assez difficile pour une **dimension d'Inspiration** de disparaître, car pour cela il faudrait qu'il y ai moins de l'équivalent <u>d'un seul Univers</u> qui croient et penses à cet univers pour qu'il disparaisse de toute personne, chaque élément de cette univers se dissipant tout jamais, rendant ces univers assez volatiles. Il existe cependant une façon de conserver des entités de ces univers, et c'est grâce à la [[Bénédiction Multiverselle]].

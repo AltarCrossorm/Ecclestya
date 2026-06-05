@@ -1,0 +1,1 @@
+Les reliques sont des objets d'une nature proche du divin, possédant des capacités comme réécrire la réalité ou redéfinir des règles fondamentales du [[Playground]]
